@@ -1,0 +1,24 @@
+<Module>
+  <Name value="Acting Governor" />
+  <Id value="ActingGovernor" />
+  <Version value="v0.3.0" />
+  <DefaultModule value="false" />
+  <ModuleCategory value="Singleplayer" />
+  <SingleplayerModule value="true" />
+  <MultiplayerModule value="false" />
+  <DependedModules>
+    <DependedModule Id="Bannerlord.Harmony" />
+    <DependedModule Id="Native" />
+    <DependedModule Id="SandBoxCore" />
+    <DependedModule Id="Sandbox" />
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="Acting Governor" />
+      <DLLName value="ActingGovernor.dll" />
+      <SubModuleClassType value="ActingGovernor.SubModule" />
+      <Tags><Tag key="DedicatedServerType" value="none" /></Tags>
+    </SubModule>
+  </SubModules>
+  <Xmls />
+</Module>
